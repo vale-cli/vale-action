@@ -230,7 +230,7 @@ with:
   fail_level: warning
 ```
 
-Needs `reviewdog` 0.21.0 or later; see [`reviewdog_version`](#reviewdog_version-default-0210).
+Needs `reviewdog` 0.21.0 or later; see [`reviewdog_version`](#reviewdog_version-default-0213).
 
 ### `filter_mode` (default: added)
 
@@ -340,14 +340,14 @@ with:
   debug: true
 ```
 
-### `reviewdog_version` (default: 0.21.0)
+### `reviewdog_version` (default: 0.21.3)
 
 The `reviewdog` release to install. The action checks each download against
 the release's published checksums.
 
 ```yaml
 with:
-  reviewdog_version: 0.21.0
+  reviewdog_version: 0.21.3
 ```
 
 ### `reviewdog_url` (default: "")

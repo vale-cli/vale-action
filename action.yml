@@ -101,7 +101,7 @@ inputs:
   reviewdog_version:
     description: "The reviewdog version to install."
     required: false
-    default: "0.21.0"
+    default: "0.21.3"
 
   reviewdog_url:
     description: "The URL to a tar.gz build of reviewdog to use in the action"
